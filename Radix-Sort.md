@@ -10,7 +10,7 @@
 
 ### Radix Sort (aka Bucket Sort)
 
-### Radix Sort is "Stable Sort" => The input sequential is same as the output if the number are the same.
+### Radix Sort is "Stable Sort" => The input sequential is the same as the output if the number are the same.
 
 ### Time Complexity of Radix Sort ? => O(nlogm) , n is the data numbers , r is the radix , max data amount is m
 ### Space Complexity if Radix Sort ? => Need Extra Space to store the bucket's data. You can also modify it by using linked-list instead of array.
