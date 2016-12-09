@@ -1,13 +1,13 @@
 
 # Data Structure GuideLine
 
-## -Array
-## -Linked List
-## -Stack
-## -Queue
-## -Tree
-## -Graph
-## -Sorting
+## [1] Array
+## [2] Linked List
+## [3] Stack
+## [4] Queue
+## [5] Tree
+## [6] Graph
+## [7] Sorting
 
 1. Selection Sort
 2. Insertion Sort
@@ -19,7 +19,7 @@
 8. Binary Tree Sort
 9. Heap Sort
 
-## -Searching
+## [8] Searching
 
 ### Sequential Search
 * linear search
