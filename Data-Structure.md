@@ -9,15 +9,15 @@
 ## [6] Graph
 ## [7] Sorting
 
-1. Selection Sort
-2. Insertion Sort
-3. Bubble Sort
-4. Shell Sort
-5. Quick Sort
-6. Merge Sort
-7. Radix Sort
-8. Binary Tree Sort
-9. Heap Sort
+* Selection Sort
+* Insertion Sort
+* Bubble Sort
+* Shell Sort
+* Quick Sort
+* Merge Sort
+* Radix Sort
+* Binary Tree Sort
+* Heap Sort
 
 ## [8] Searching
 
