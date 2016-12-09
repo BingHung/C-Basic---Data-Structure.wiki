@@ -1,5 +1,5 @@
 
-# [Data Structure]Guide Line
+# Data Structure GuideLine
 
 ## -Array
 ## -Linked List
