@@ -7,3 +7,10 @@
 * method , attributes
 * getter setter
 * const , this 
+
+# STL
+* vector
+* map
+* function
+* dequeue
+* string
