@@ -16,4 +16,14 @@
 * Average Case => (1+n)/2 ~ O(n)
 
 # [3] Binary Search 
-* Previous Assumption -> 
+* Previous Assumption -> Have Been Sorted Already 
+
+## Compare to Binary Search and Linear Search
+* Linear Search is suitable for 
+ * not in ordered data 
+ * less data # 
+ * record often changes situations
+* Binary Search is more suitable for 
+ * Sorted data
+ * More Data #
+ * Data Not frequently changed situation (e.g. insert , delete , update ...)
