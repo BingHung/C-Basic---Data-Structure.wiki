@@ -27,3 +27,8 @@
  * Sorted data
  * More Data #
  * Data Not frequently changed situation (e.g. insert , delete , update ...)
+
+## Time Complexity
+* Best Case => O(1)
+* Worst Case => O(log2n)
+* Average Case => O(log2n)
