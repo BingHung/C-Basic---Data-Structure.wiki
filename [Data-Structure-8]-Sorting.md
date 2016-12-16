@@ -56,6 +56,10 @@
 * Shell is easy to implement and its suitable even if the amount of data is large 
  d suggestions (from Kunth) -> 1 , 4 , 13 , 40 , ...  
 
+# Quick Sort 
+
+# Merge Sort
+
 # Radix Sort
 
 ### 基數排序 (Radix Sort) => Imagine it as Poker card , is much easier to think of  => 先比大小再比花色 (Compare to number first then Color )
@@ -75,3 +79,6 @@
 ### Time Complexity of Radix Sort ? => O(nlogm) , n is the data numbers , r is the radix , max data amount is m
 ### Space Complexity if Radix Sort ? => Need Extra Space to store the bucket's data. You can also modify it by using linked-list instead of array.
  
+# Binary Tree Sort 
+
+# Heap Sort  
