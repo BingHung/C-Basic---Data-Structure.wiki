@@ -125,8 +125,22 @@
 
 ### Linear Probing
 * Since collision look for another slot on the same bucket , if overflow look for the space in next bucket ,.... keep going , if there you come back to starting pt (means all the hash table is full)
+* Probing Method : (f(x)+ i) % b 
+ * f(x) : hash function
+ * i : collision numbers
+ * b : hash table size 
 * Suitable for "Not Full" Hash Table
 * If it is near to full , enlarge the hash table
+* Cons : it may coz collision occcur again and again (cluster....)
 
 ### Quadratic Probing
-*  
+* We apply this method to acc jump out of the cluster area 
+* (f(x)+-i^2) % b
+
+### Rehashing
+* f1(x) -> if collision -> f2(x) ...  
+
+? How about delete combine to collision problem ???
+
+### Chaining
+
