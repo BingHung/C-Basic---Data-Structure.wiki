@@ -1,3 +1,26 @@
+# What is sorting ?
+* The purpose of sorting -> (1. searching  2. matching)
+ * Selection Sort
+ * Insertion Sort
+ * Bubble Sort
+ * Shell Sort
+ * Quick Sort
+ * Merge Sort
+ * Radix Sort
+ * Binary Tree Sort
+ * Heap Sort 
+
+# Sorting Classification
+* according to store position 
+ * Internal Sorting -> All in memory
+ * External Sorting
+* according the changes of the same data, the order before and after sorting
+ * Stable Sorting 
+ * Unstable Sorting
+* according to sorting efficiency 
+ * easy sort O(n^2) -> selection , insertion , bubble sort 
+ * high order sort O(nlog2n) -> merge , heap sort   
+
 # Radix Sort
 
 ### 基數排序 (Radix Sort) => Imagine it as Poker card , is much easier to think of  => 先比大小再比花色 (Compare to number first then Color )
