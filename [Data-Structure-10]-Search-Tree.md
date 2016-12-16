@@ -62,7 +62,10 @@
 * order = 4 B tree * 2-3-4 Tree 
 
 ## [Searching] B Tree
+* similar to 2-3 and 2-3-4 tree
 
 ## [Insert] B Tree
+* similar to 2-3 and 2-3-4 tree
 
 ## [Delete] B Tree 
+* similar to 2-3 and 2-3-4 tree
