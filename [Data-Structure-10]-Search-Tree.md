@@ -28,11 +28,30 @@
 * time complexity same as AVL O(logn) depend on the height 
 
 ## [Search] 2-3 Tree
+* Null means search fail 
+* time complexity O(logn)
 
 ## [Insert] 2-3 Tree
+* Case1 => Search first -> have blank space -> just insert
+* Case2 => Search First -> Full -> Push the mid to parent 
+* time complexity O(logn)
 
 ## [Delete] 2-3 Tree
+* Case1 Delete interior node
+* Case2 Delete leaf node 
+ * Case 2-1 (10-23) 
+ * Case 2-2 (R has 2 keys)(10-23) -> rotate (R , CCW)
+ * Case 2-3 (L has 2 keys)(10-24) -> rotate (L , CW)
+ * Case 2-4 (LMR, all of them just have one key) (10-24 ~ 25) -> merge 
+      * Case 2-4-1 -> delete mid -> merge right  
+      * Case 2-4-2 -> delete left -> merge left
+      * Case 2-4-3 -> delete right -> merge right
 
 # 2-3-4 Tree
+* degree of interior node (2~3~4) -> 2 node , 3 node , 4 node 
+* similar as 2-3 tree ...
 
 # B Tree
+
+## m-way search tree 
+* interior node degree <= m
