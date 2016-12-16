@@ -37,6 +37,17 @@
 * space complexity
  * O(1) -> need one extra space to record how many data that we've already insert. (var next)
 
+# Bubble Sort
+* n data , n-1 round 
+* every round switch the max number in the list to the right 
+* record how many number that have been sorted 
+* Its stable sort
+* time complexity -> (in best , worst , avg) = O(n^2)
+* space complexity -> O(1) -> one extra space to save (temp)
+
+# Shell Sort
+
+
 # Radix Sort
 
 ### 基數排序 (Radix Sort) => Imagine it as Poker card , is much easier to think of  => 先比大小再比花色 (Compare to number first then Color )
