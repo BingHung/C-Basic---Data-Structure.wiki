@@ -55,3 +55,14 @@
 
 ## m-way search tree 
 * interior node degree <= m
+* include (BST , AVL , 2-3 , 2-3-4 ...)
+
+## B tree Definition 
+* order = 3 B tree = 2-3 Tree
+* order = 4 B tree * 2-3-4 Tree 
+
+## [Searching] B Tree
+
+## [Insert] B Tree
+
+## [Delete] B Tree 
