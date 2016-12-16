@@ -46,7 +46,15 @@
 * space complexity -> O(1) -> one extra space to save (temp)
 
 # Shell Sort
-
+* Staggered the whole array according to previous set interval length.
+* divide into numerous(d) small array.
+* Sorted it by insertion sort individually . till d = 1 
+* compare to pure insertion sort , shell -> (decrease the times that you move data , enhance sorting performance)
+* time complexity -> O(nlog2n) ~ O(n^2) -> depend on d 
+* space complexity -> O(1)-> temp()
+* Its unstable sort
+* Shell is easy to implement and its suitable even if the amount of data is large 
+ d suggestions (from Kunth) -> 1 , 4 , 13 , 40 , ...  
 
 # Radix Sort
 
