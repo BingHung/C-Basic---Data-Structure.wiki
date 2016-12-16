@@ -21,6 +21,22 @@
  * easy sort O(n^2) -> selection , insertion , bubble sort 
  * high order sort O(nlog2n) -> merge , heap sort   
 
+# Selection Sort
+* Pick the smallest number in the left data set 
+* Record how many times that you are already sort.
+* n data , you'll have n-1 round 
+* Its unstable sort
+
+# Insertion Sort
+* similar to poker games , when someone is dealing the card , you can sort at the same time .
+* Its stable sort
+* time complexity
+ * Best Case O(n)
+ * Worst Case O(n^2)
+ * Average Case O(n^2)
+* space complexity
+ * O(1) -> need one extra space to record how many data that we've already insert. (var next)
+
 # Radix Sort
 
 ### 基數排序 (Radix Sort) => Imagine it as Poker card , is much easier to think of  => 先比大小再比花色 (Compare to number first then Color )
