@@ -1,4 +1,4 @@
-# [1] Stack Intro
+# [1] Queue Intro
 * front
 * rear
 * add (enqueue)
