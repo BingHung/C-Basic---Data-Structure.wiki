@@ -57,6 +57,8 @@
  d suggestions (from Kunth) -> 1 , 4 , 13 , 40 , ...  
 
 # Quick Sort 
+* pick a "pivot" from current data 
+* switch pivot -> finally the number in the left hand side 
 
 # Merge Sort
 
@@ -82,3 +84,4 @@
 # Binary Tree Sort 
 
 # Heap Sort  
+
